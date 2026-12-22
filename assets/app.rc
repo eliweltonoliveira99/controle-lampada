@@ -1,0 +1,26 @@
+#pragma code_page(65001)
+#include <winres.h>
+1 ICON "assets/lampada.ico"
+
+1 VERSIONINFO
+FILEVERSION 0,2,0,0
+PRODUCTVERSION 0,2,0,0
+FILEOS 0x40004L
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041604b0"
+    BEGIN
+      VALUE "FileDescription", "Controle da lâmpada"
+      VALUE "FileVersion", "0.2.0"
+      VALUE "ProductName", "Lâmpada do quarto"
+      VALUE "ProductVersion", "0.2.0"
+      VALUE "OriginalFilename", "controle-lampada.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x416, 1200
+  END
+END

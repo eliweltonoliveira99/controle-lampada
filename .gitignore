@@ -1,0 +1,10 @@
+/target/
+/dist/
+.env
+.env.*
+devices.json
+snapshot.json
+tinytuya.json
+tuya-raw.json
+*.dpapi
+*.pdb

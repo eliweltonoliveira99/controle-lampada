@@ -1,0 +1,37 @@
+Lâmpada do quarto  •  Windows x64
+
+Abra controle-lampada.exe com dois cliques. O programa usa o perfil
+protegido da sua conta do Windows. Não precisa de instalador nem terminal.
+
+Abrir de novo restaura a janela. Minimizar oculta a janela na bandeja.
+Clique no ícone para reabrir. O X permite escolher Encerrar, Manter na
+bandeja ou Cancelar. A opção Sair no menu do ícone encerra diretamente.
+
+Para controlar a luz
+
+• Ligar e Desligar têm efeito imediato.
+• Em Branca, escolha Branco quente ou Branco frio e clique em
+  Aplicar luz branca. Mudar só o tom conserva o brilho branco.
+• Ajuste o brilho na barra ou escolha um percentual. Clique em Aplicar.
+• Em Cor, escolha uma amostra ou ajuste matiz, saturação e brilho.
+  Clique em Aplicar cor. Cada modo tem seu próprio brilho.
+• Descartar prévia ou Esc cancela a edição da aba atual.
+• F5 ou a seta circular consulta o estado. A engrenagem abre Configurações.
+
+Primeiro uso em outra conta ou computador
+
+1. Ligue a lâmpada à energia e conecte o computador à mesma rede local.
+2. Clique em Importar devices.json e escolha o cadastro local da lâmpada.
+   Se houver vários aparelhos, use os campos manuais para o ID e a chave.
+3. Se faltar o IP, use Obter IP e versão de snapshot.json ou digite o IP
+   da lâmpada. O aplicativo confere o ID antes de usar o snapshot.
+4. Confirme a versão Tuya e clique em Testar e salvar. O teste consulta
+   o estado sem mudar a luz. O Windows protege o perfil nesta conta.
+
+Se não houver resposta, verifique a energia, a rede e o IP. Feche outros
+controladores locais e use Reconectar. Se o roteador tiver mudado o IP,
+atualize-o na engrenagem. Se a lâmpada tiver sido pareada de novo,
+importe o cadastro atualizado.
+
+Guarde os arquivos de configuração em local privado. Para compartilhar
+o programa, distribua apenas o executável e estas instruções.
